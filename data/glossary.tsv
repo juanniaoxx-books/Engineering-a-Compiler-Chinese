@@ -1,0 +1,913 @@
+en	zh	note	chapter
+abstract data type	抽象数据类型		5
+abstract syntax tree	抽象语法树	AST	4
+accept action	接受动作	accept	3
+accepting state	接受状态		2
+access link	访问链接		6
+access method	访问方法		7
+activation	激活		6
+activation record	活动记录		6
+activation record pointer	活动记录指针	ARP	5
+active value	活跃值	4.7.1	4
+actual parameter	实参		6
+acyclic dfa	无环 DFA		2
+ad-hoc matching	特设匹配		11
+address mode	寻址模式		8
+address polynomial	地址多项式		7
+addressability	可寻址性		6
+addressability slot	可寻址性槽		6
+aggregate object	聚合对象	7.3.2	7
+ahead-of-time compiler	提前编译器	AOT	1
+algebraic reassociation	代数重结合		7
+algebraic simplification	代数化简		11
+algol-like language	类 Algol 语言	ALL	6
+alias	别名		6
+alias analysis	别名分析		8
+alignment restriction	对齐限制		5
+alphabet	字母表		2
+alternation	选择	正则表达式中的 | 运算	2
+ambiguity	二义性		3
+ambiguous jump	二义跳转		4
+ambiguous memory reference	有歧义的访存引用		10
+ambiguous reference	有歧义的引用		8
+ambiguous value	有二义性的值	4.7.1	4
+ancillary data structure	辅助数据结构	4.1	4
+anticipability	可预期性		9
+anticipable expression	可预期表达式	ANTOUT	9
+antidependence	反依赖	指令调度中的顺序约束；partA 已采用	12
+arena-based allocation	基于 arena 的分配		6
+argument	实参		6
+arity	元数		4
+array	数组		5
+array of structure	结构数组		7
+artificial entry node	人工入口结点		8
+attribute grammar	属性文法		5
+autoincrement address mode	自增地址模式		10
+automatic variable	自动变量	4.7.3	4
+availability	可用性		9
+available expression	可用表达式	AVAILIN	9
+back edge	回边		10
+back end	后端		1
+back-end generator	后端生成器		11
+backtrack	回溯		3
+backtrack-free grammar	无回溯文法		3
+backus-naur form	巴科斯–瑙尔范式	BNF	3
+backward branch	后向分支		10
+backward list scheduling	后向表调度		12
+backward problem	反向问题		9
+balanced scheduling	平衡调度		12
+base address	基地址		6
+base name	基名	SSA 名字的基名	9
+base type	基本类型		5
+basic block	基本块		8
+batch collector	批量回收器		6
+biased coloring	偏置着色		13
+binary search	二分查找		7
+binding	绑定		4
+block boundary	块边界	4.3.2	4
+block-contiguous	块连续		4
+bottom element	底元素	⊥	9
+bottom-up parser	自底向上的语法分析器		3
+bottom-up parsing	自底向上语法分析		3
+bottom-up rewrite system	自底向上改写系统	BURS	11
+branch straightening	分支拉直		14
+byte-oriented operation	面向字节的操作		7
+bytecode	字节码		1
+bytecode distribution	字节码分发		1
+cache	高速缓存		5
+cache block	缓存块		5
+cache frame	缓存帧		5
+cache line	缓存行		5
+call by name	按名调用		6
+call by reference	按引用调用		6
+call by value	按值调用		6
+call by value-result	按值-结果调用		6
+call graph	调用图		6
+call site	调用点		8
+call-by-name	按名调用		6
+call-by-reference	按引用传递		7
+call-by-reference parameter	按引用参数		7
+call-by-value	按值传递		7
+call-by-value parameter	按值参数		7
+callee	被调用者		6
+callee-saves register	被调用者保存寄存器		6
+caller	调用者		6
+caller-saves register	调用者保存寄存器		6
+calling sequence	调用序列		6
+candidate operation	候选操作		10
+candidate tree	候选树		8
+canonical collection of sets of lr(1) items	LR(1) 项集的规范集合	CC	3
+case label	case 标号		7
+case statement	多路分支语句		7
+check elimination	检查消除		5
+check motion	检查移动		5
+chordal graph	弦图		13
+chromatic number	色数		13
+church-rosser property	Church-Rosser 性质		9
+class hierarchy analysis	类层次分析		4
+class loader	类加载器		5
+classification table	分类表		2
+clean spilling	干净溢出		13
+clean value	干净值		13
+clique	团	图论术语	13
+clique separator	团分离器		13
+cloning for context	为上下文进行克隆		12
+closed class structure	封闭的类结构		5
+closure	闭包	closure 函数	2
+closure property	封闭性质		2
+closure-free regular expression	无闭包正则表达式	closure-free RE	2
+coalescing	合并		6
+coalescing activation records	合并活动记录		6
+code cache	代码缓存		8
+code generation	代码生成		1
+code hoisting	代码提升		10
+code motion	代码移动		10
+code shape	代码形状		7
+code sinking	代码下沉		10
+code template	代码模板		11
+code vector	代码向量		5
+code-generator generator	代码生成器生成器		11
+cold code	冷代码		8
+colorability	可着色性		13
+column-major order	列主序		5
+common block	公共块		6
+common subexpression elimination	公共子表达式消除		10
+compaction	紧缩		6
+compensation code	补偿代码		12
+compilation trigger	编译触发条件		14
+compilation unit	编译单元		8
+compile on call	调用时编译		14
+compile-on-call	调用时编译		14
+compiler	编译器		1
+complement	补运算		2
+complete fa	完备有限自动机	显式包含所有错误转移	2
+complete item	完成项		3
+compound type	复合类型		5
+concatenation	连接		2
+condition code	条件码		7
+conditional move	条件移动		7
+configuration	配置	NFA 同时活跃的状态集合	2
+conformable	相容	运算符与操作数的关系	5
+connected component	连通分量		8
+conservative coalescing	保守合并		13
+conservative collector	保守式收集器		6
+conservative marking	保守标记		6
+constant folding	常量折叠		8
+constant pool	常量池	4.7.3	4
+constant propagation	常量传播		8
+constructed type	构造类型		5
+context-free grammar	上下文无关文法		3
+context-free language	上下文无关语言		3
+contextually resolved name	依赖上下文解析的名字		9
+control dependence	控制依赖		10
+control-flow graph	控制流图	CFG	8
+control-flow simplification	控制流化简		7
+copy coalescing	复写合并	亦作复写合并	8
+copy folding	复写折叠		9
+copy propagation	复写传播		10
+copying collector	复制收集器		6
+core item	核心项		3
+core state	核心状态		2
+cost estimate	代价估算		11
+cost model	代价模型		11
+critical edge	关键边		9
+critical operation	关键操作		10
+critical path	关键路径		12
+cross jumping	交叉跳转		10
+cyclic structure	循环结构		6
+data area	数据区	4.7.3	4
+data dependence	数据依赖		12
+data hazard	数据冒险		12
+data-dependence graph	数据依赖图		4
+data-flow analysis	数据流分析		8
+dead code	死代码		10
+dead code elimination	死代码消除		10
+dead effect	死效果		11
+dead value	死值		11
+dead-end transition	死端转移		2
+debugging compiler	调试编译器		8
+declaring scope	声明作用域	4.7.3	4
+default case	default 分支		7
+define-before-use	先定义后使用		3
+defining occurrence	定义性出现		5
+definition point	定值点		9
+definitive ir	权威 IR	4.2	4
+degree	度数		13
+delay slot	延迟槽		4
+demand for registers	寄存器需求		8
+deoptimization	去优化		8
+dependence analysis	依赖分析		1
+dependence constraint	依赖约束		12
+dependence graph	依赖图		12
+dereference operator	解引用运算符	4.2	4
+derivation	推导		3
+derivative ir	派生 IR	4.2	4
+destructive operation	破坏性操作		4
+deterministic finite automaton	确定性有限自动机	DFA	2
+dfa minimization	DFA 最小化		2
+direct address computation	直接地址计算		7
+direct left recursion	直接左递归		3
+direct-coded parser	直接编码的语法分析器		3
+direct-coded scanner	直接编码扫描器		2
+direct-mapped	直接映射		14
+direct-mapped cache	直接映射高速缓存		5
+directed acyclic graph	有向无环图	4.3.1	4
+dirty value	脏值		13
+dispatch	分派		6
+dispatch discipline	分派规则		12
+display	显示表	static-link 语境中的 display	6
+dominance	支配		9
+dominance frontier	支配边界		9
+dominator	支配结点		9
+dominator tree	支配树		9
+dominator-based value numbering technique	基于支配关系的值编号技术	DVNT	10
+dope vector	信息向量	已有译法，见 ch06	6
+double buffering	双缓冲		2
+doubly-linked list	双向链表		6
+downward exposed use	向下暴露使用		12
+downward-exposed	向下暴露		10
+downward-exposed definition	向下暴露定义	DEDEF	9
+downward-exposed expression	向下暴露表达式	DEEXPR	9
+dynamic binding	动态绑定		5
+dynamic dispatch	动态分派		6
+dynamic linking	动态链接		9
+dynamic scoping	动态作用域		5
+earliest placement	最早放置位置		10
+effective virtual address	有效虚拟地址		7
+elapsed time	运行耗时	程序在系统上独立运行所需的时间	1
+empty string	空串		2
+emulator	模拟器		1
+end-of-block pointer	块尾指针		6
+entry table	入口表		14
+enumerated type	枚举类型		5
+epilog	尾声		12
+epilog sequence	尾声序列		6
+epsilon-production	ϵ-产生式		3
+error entry	错误表项		3
+error production	错误产生式		3
+error recovery	错误恢复		3
+error state	错误状态		2
+escape analysis	逃逸分析		14
+escape sequence	转义序列		2
+exclusion set	排除集		13
+execution frequency	执行频率		13
+execution model	执行模型		14
+exhaustive search	穷举搜索		11
+exit stub	出口桩		14
+expander	展开器		11
+explicit heap management	显式堆管理		6
+explicit length representation	显式长度表示		5
+exposed value	暴露值		8
+expression tree	表达式树		7
+extended basic block	扩展基本块	EBB	8
+fall-through	直落		7
+fall-through branch	直落分支		4
+false sharing	伪共享		10
+false zero	假零	数组的假零 @m0	7
+final state	最终状态		2
+finite automaton	有限自动机		2
+finite closure	有限闭包		2
+finite descending chain property	有限下降链性质		9
+first set	FIRST 集合		3
+first-class object	一等对象		5
+first-fit allocation	首次适配分配		6
+first-fit allocator	首次适配分配器		6
+five-tuple	五元组		2
+fixed point	不动点		9
+fixed-point algorithm	不动点算法		2
+fixed-point computation	不动点计算		2
+flow insensitive	流不敏感		9
+flow of values	值流动	4.3.1	4
+flush	刷新		5
+follow set	FOLLOW 集合		3
+formal parameter	形参		6
+forward branch	前向分支		8
+forward list scheduling	前向表调度		12
+forward problem	前向问题		9
+forward substitution	前向替换		11
+fragmentation	碎片		14
+free list	空闲链表		6
+free variable	自由变量		5
+fringe	下沿	与 partA 一致；partC 用「边界」	3
+front end	前端		1
+frontier	边界	语法树/栈分析中的 frontier	3
+fully associative cache	全相联高速缓存		5
+function	函数		5
+function prototype	函数原型		5
+function-valued parameter	函数值形参		9
+functional unit	功能单元		12
+garbage collection	垃圾回收		6
+generalized summary set	广义摘要集合		9
+generate-and-test	生成并测试		11
+generational collector	分代收集器		6
+global code placement	全局代码布局	8.6.2	8
+global data-flow analysis	全局数据流分析		8
+global display	全局显示表		6
+global name	全局名字		9
+global optimization	全局优化		8
+goal symbol	目标符号		3
+goto	goto	goto 函数，保留原名	3
+granularity of optimization	优化粒度		14
+graph coloring	图着色		13
+graph reduction	图归约		9
+graph-coloring allocator	图着色分配器		13
+hand-coded scanner	手写扫描器		2
+hand-crafted scanner	手工构造的扫描器		2
+handle	句柄		3
+handle-finding dfa	句柄查找 DFA		3
+hardware cache	硬件缓存		14
+hardware interlock	硬件互锁		12
+hash collision	哈希冲突		4
+hash map	哈希映射		1
+hash-linking	哈希链接	4.3.1	4
+header	头结点	SSA 图中 SCC 的头结点	10
+header field	头字段		10
+header node	头结点		5
+heap	堆		5
+heap allocation	堆分配		6
+hierarchical allocator	分层分配器		13
+hoisting	提升	代码提升	9
+hot code	热代码		8
+hot method	热点方法		14
+hot path	热路径		8
+hot threshold	热点阈值		14
+hot trace	热点轨迹		14
+hot-method optimization	热方法优化		14
+hot-method optimizer	热点方法优化器		8
+hot-trace optimization	热点轨迹优化		14
+hot-trace optimizer	热点轨迹优化器		8
+identifier	标识符		2
+ILOC	ILOC	中间语言，书中保留原名	1
+immediate dominator	直接支配结点		9
+immediate field	立即数字段	4.2	4
+immediate load	立即数加载		4
+immediate-multiply operation	立即数乘法操作		1
+implicit conversion	隐式转换		5
+implicit deallocation	隐式释放		6
+indirect assignment	间接赋值		8
+indirect left recursion	间接左递归		3
+indirection table	间接表		6
+indirection vector	间接向量		5
+induction variable	归纳变量		8
+inheritance hierarchy	继承层次结构		4
+initiation interval	启动间隔		12
+inline method cache	内联方法缓存		6
+inline substitution	内联替换	8.7.1	8
+input stream	输入流		2
+instruction	指令	与 operation 相区分	1
+instruction bundle	指令束		12
+instruction cache	指令缓存		8
+instruction scheduling	指令调度		1
+instruction selection	指令选择		1
+instruction set architecture	指令集架构	ISA	1
+instruction-level parallelism	指令级并行	ILP	12
+instrumented executable	插桩可执行文件		8
+interference	干涉	活跃范围之间的冲突	13
+interference graph	干涉图		13
+interference-region spilling	干涉区域溢出		13
+interim entry	中途入口		12
+intermediate representation	中间表示	IR	1
+interpreter	解释器		1
+interprocedural	过程间的		4
+interprocedural analysis	过程间分析		9
+interprocedural constant propagation	过程间常量传播		9
+interprocedural may modify	过程间可能修改	MAYMOD	9
+interprocedural may reference	过程间可能引用	MAYREF	9
+interprocedural methods	过程间方法		8
+interprocedural optimization	过程间优化		8
+interprocedural summary analysis	过程间摘要分析		7
+interprocedural summary problem	过程间摘要问题		9
+interrupt-driven profile	中断驱动的剖析数据		14
+interrupt-driven profiling	中断驱动的剖析		14
+interval graph	区间图		13
+intraprocedural	过程内的		4
+intraprocedural methods	过程内方法		8
+irreducible graph	不可归约图		9
+irregular entity	不规则实体		5
+irregular variable	不规则变量	4.7.3	4
+issue	发射		12
+issue slot	发射槽		12
+iterated coalescing	迭代合并		13
+join point	汇合点		9
+jump function	跳转函数		9
+jump table	跳转表		7
+just-in-time compilation	即时编译	JIT	8
+just-in-time compiler	即时编译器	JIT	1
+k-coloring	k-着色		13
+keyword	关键字		2
+kleene closure	Kleene 闭包		2
+kleene's algorithm	Kleene 算法	DFA 到 RE 的构造	2
+late binding	晚绑定		5
+latency	延迟		12
+latency-weighted distance	延迟加权距离		12
+later placement	较晚放置位置		10
+lattice of types	类型格		5
+lazy code motion	惰性代码移动	4.3.2	4
+lazy parameter	惰性参数		6
+leader	首操作	基本块的第一条操作	4
+leading zero	前导零		2
+leaf procedure	叶过程		6
+leaf-call optimization	叶调用优化		10
+least recently used	最近最少使用	LRU	14
+least-recently-used replacement	最近最少使用替换		5
+left factoring	提取左公因子		3
+left recursion	左递归		3
+left-factor	提取左因子		3
+left-hand side	左部	LHS	11
+left-recursive grammar	左递归文法		5
+leftmost derivation	最左推导		3
+lexeme	词素		2
+lexical analysis	词法分析		2
+lexical analyzer	词法分析器		2
+lexical error	词法错误		2
+lexical level	词法层级		6
+lexical naming hierarchy	词法命名层次		5
+lexical nesting level	词法嵌套层级		6
+lexical scope	词法作用域		4
+lexical syntax	词法语法		2
+lftr edge	LFTR 边		10
+lifetime	生存期	4.7.3	4
+linear function test replacement	线性函数测试替换	LFTR	12
+linear ir	线性 IR		4
+linear list	线性表		4
+linear scan allocator	线性扫描分配器		13
+linear search	线性查找		7
+linear-function test replacement	线性函数测试替换	LFTR	10
+link-time optimization	链接时优化		8
+linkage convention	链接约定		6
+list constructor	列表构造器		5
+list scheduling	表调度		12
+live analysis	活跃分析		11
+live range	活跃范围		13
+live value	活跃值		11
+live variable	活跃变量		8
+live variable analysis	活跃变量分析	8.6.1	8
+live-range splitting	活跃范围分裂		13
+liveness	活跃性		1
+livenow	LIVENOW	每条运算处活跃值的集合	11
+ll(1) condition	LL(1) 条件		3
+load-time compilation	加载时编译		14
+local data area	局部数据区		5
+local optimality	局部最优性		11
+local optimization	局部优化		8
+local value numbering	局部值编号	LVN	8
+logical window	逻辑窗口		11
+lookahead symbol	前瞻符号		3
+lookahead window	前瞻窗口		12
+loop	循环		8
+loop fusion	循环融合		8
+loop invariant	循环不变量	循环各次迭代之间不变的值	1
+loop kernel	循环内核		12
+loop nest	循环嵌套		8
+loop unrolling	循环展开		10
+loop unswitching	循环开关外提		10
+loop-carried dependence	循环携带依赖		12
+loop-closing branch	闭合循环的分支		7
+loop-invariant calculation	循环不变计算		8
+loop-invariant code motion	循环不变代码移动		1
+loop-invariant expression	循环不变表达式		10
+lost-copy problem	丢失复写问题		9
+low-level ir	低级 IR	LLIR	1
+lr(1) item	LR(1) 项		3
+lvalue	左值		7
+machine code	机器码		1
+machine dependent	机器相关		10
+machine independent	机器无关		10
+mark bit	标记位		6
+mark-sweep	标记-清扫		6
+mark-sweep collector	标记-清扫收集器		6
+mark-sweep garbage collector	标记-清除垃圾回收器		10
+matcher	匹配器		11
+maximal munch scanner	最大吞噬扫描器		2
+maximal ssa form	最大 SSA 形式		9
+meet operation	交运算		9
+meet operator	交会运算符		9
+meet-over-all-paths solution	所有路径交会解		9
+memory bound	访存受限		8
+memory leak	内存泄漏		6
+memory model	内存模型	4.7.1	4
+memory-to-memory model	内存到内存模型	4.7.1	4
+method cache	方法缓存		6
+method optimizer	方法优化器		14
+method vector	方法向量		5
+method-level optimizer	方法级优化器		14
+microsyntax	微语法		2
+minimal dfa	最小 DFA		2
+minimal ssa	最小 SSA 形式		9
+mixed-mode environment	混合模式环境		14
+modulo scheduling	模调度		12
+monotone function	单调函数		2
+multiple inheritance	多重继承		5
+multipool allocator	多池分配器		6
+multiset discrimination	多重集判别	章末注记	4
+name equivalence	名称等价		5
+name identity	名字同一性		10
+name mangling	名字修饰		6
+name resolution	名字解析	4.5.1	4
+name space	名字空间	4.1	4
+name-mangled label	经名字修饰的标号		7
+naming discipline	命名规约		4
+naming environment	命名环境		5
+naming scheme	命名方案		4
+native-code cache	本机代码缓存		14
+native-code environment	本机代码环境		14
+node splitting	结点拆分		9
+noncore state	非核心状态		2
+nondeterministic finite automaton	非确定性有限自动机	NFA	2
+nonlocal jump	非局部跳转		4
+nonterminal	非终结符		3
+np-complete	NP 完全		1
+null-terminated character string	空字符结尾的字符串		7
+null-terminated string	空字符结尾的字符串		5
+nursery	托儿所	首次出现附原文	6
+object code	目标代码		1
+object record	对象记录	OR	5
+object-oriented language	面向对象语言	OOL	6
+observational equivalence	观察等价		8
+off-trace	轨迹外		14
+on-stack code replacement	栈上代码替换	14.5.2	14
+on-trace	沿轨迹		14
+one-address code	单地址码		4
+open class structure	开放的类结构		5
+operation	操作	与 instruction 相区分	1
+operation tree	运算树		11
+operator strength reduction	运算符强度削弱	OSR	8
+optimistic algorithm	乐观算法		9
+optimization	优化		1
+optimization sequence	优化序列		10
+optimizer	优化器		1
+optimizing compiler	优化编译器		8
+or pointer	OR 指针	ORP	6
+out-of-ssa translation	从 SSA 形式翻译出去		9
+packed vliw processor	打包 VLIW 处理器		12
+padding	填充		5
+page frame	页帧		5
+page map	页映射		5
+parallel copy group	并行复写组		9
+parameter promotion	参数提升		10
+parametric polymorphism	参数多态		5
+parse tree	分析树	与 partB 一致；partC 用「语法分析树」	3
+parser	语法分析器		1
+parser generator	语法分析器生成器		3
+parsing	语法分析		3
+partially complete item	部分完成项		3
+partially dead	部分死		14
+partially redundant	部分冗余		10
+pass	遍	编译器对程序的一次遍历处理	1
+passive splitting	被动分裂		13
+pattern tree	模式树		11
+pc-relative branch	PC 相对分支		4
+peephole optimization	窥孔优化		11
+peephole optimizer	窥孔优化器		11
+peephole selector	窥孔选择器		11
+peephole window	窥孔窗口		11
+perfect hash function	完美哈希函数		2
+performance counter	性能计数器		8
+pessimistic	悲观		9
+phase shift	阶段转换		14
+phi function	φ 函数		9
+physical register	物理寄存器	目标机器 ISA 中的实际寄存器	1
+physical window	物理窗口		11
+pipeline	流水线		12
+pipelined execution	流水线执行		12
+pointer disambiguation	指针消歧		9
+polymorphism	多态		5
+positive closure	正闭包		2
+possibility	可能项	LR(1) 项的一种分类	3
+postdominance	后支配		10
+postdominator	后支配结点		10
+postorder	后序		10
+postorder treewalk	后序树遍历		3
+postreturn sequence	返回后序列		6
+powerset	幂集	记作 2^N	2
+precall sequence	调用前序列		6
+precise collector	精确式收集器		6
+precise marking	精确标记		6
+predicated execution	谓词执行		7
+predicated operation	谓词执行的操作	4.3.2	4
+predication	谓词执行		12
+predictive grammar	预测文法		3
+preferencing mechanism	偏好机制		13
+prefetch	预取		5
+prefix layout	前缀布局		5
+preorder walk	前序遍历		9
+priority queue	优先队列		8
+procedure cloning	过程克隆		10
+procedure linkage	过程链接		6
+procedure placement	过程布局	8.7.2	8
+procedure-valued parameter	过程值形参		9
+procedure-valued variable	过程值变量		9
+production	产生式		3
+profile data	剖析数据	4.2	4
+profile information	剖析信息	与 8.6.2 节一致	8
+profitability	收益性		8
+profitable	有收益的		8
+program point	程序点		8
+progressive translation	渐进翻译		5
+prolog	序言		12
+prolog loop	序言循环		8
+prolog sequence	序言序列		6
+promotion	提升	promotion 与 hoisting 同译「提升」	10
+pruned ssa	剪枝 SSA 形式		9
+pruned ssa form	剪枝 SSA 形式		9
+pseudointerference	伪干涉		13
+pseudooperation	伪操作		4
+pumping lemma	泵引理		3
+quadruple	四元组		4
+qualified name	限定名		5
+quote-quad operator	quote-quad 运算符	APL 运算符名，保留原文	14
+range check	范围检查		7
+rank	等级	树高平衡算法中的 rank	8
+rank function	秩函数		8
+reaching definition	到达定值	REACHES	9
+reaching definitions	到达定义		11
+receiver	接收者		5
+receiver class	接收者类		6
+recognizer	识别器		2
+recurrence	递推		12
+recursive descent	递归下降		3
+reduce action	归约动作		3
+reduce item	归约项		3
+reduce-reduce conflict	归约-归约冲突		3
+reduce-reduce error	归约-归约错误		3
+reducibility	可归约性		9
+reducible graph	可归约图		9
+redundancy elimination	冗余消除		10
+reference count	引用计数		6
+reference counting	引用计数		6
+reference occurrence	引用性出现		5
+reference string	引用串		13
+region constant	区域常量		10
+region of visibility	可见范围	4.7.3	4
+regional methods	区域方法		8
+register	寄存器		1
+register allocation	寄存器分配		1
+register allocator	寄存器分配器		1
+register class	寄存器类		13
+register name	寄存器名		2
+register pressure	寄存器压力		7
+register promotion	寄存器提升		13
+register scavenging	寄存器拾荒		13
+register specifier	寄存器说明符		2
+register transfer language	寄存器传送语言	RTL	4
+register window	寄存器窗口		7
+register-save area	寄存器保存区		6
+register-to-register memory model	寄存器到寄存器的内存模型		13
+register-to-register model	寄存器到寄存器模型	4.7.1	4
+register-transfer language	寄存器传送语言	RTL	11
+regular expression	正则表达式	RE	2
+regular language	正则语言		2
+relocatable	可重定位的		7
+relocatable symbol	可重定位符号		11
+rematerializable	可重新求值的		13
+rematerializable value	可重新求值的值		13
+rematerialization	重新求值		13
+repository	存储库	表的记录存储	4
+reserved word	保留字		2
+resource constraint	资源约束		12
+retargeting	重定目标		1
+return address	返回地址		6
+return jump function	返回跳转函数		9
+return value address	返回值地址		6
+reverse cfg	反向 CFG		9
+reverse dominance frontier	逆支配边界	RDF	10
+reverse postorder	逆后序遍历	RPO	9
+rewrite rule	改写规则		11
+right recursion	右递归		3
+right-hand side	右部	RHS	11
+right-recursive grammar	右递归文法		5
+rightmost derivation	最右推导		3
+roll back	回退		2
+round-robin	轮转		13
+row-major order	行主序		5
+rule set	规则集		11
+runtime exception	运行时异常		8
+runtime optimization	运行时优化		14
+runtime optimizer	运行时优化器		1
+runtime profile data	运行时剖析数据		14
+runtime system	运行时系统		6
+rvalue	右值		7
+safety	安全性		8
+scalar optimization	标量优化		8
+scalar promotion	标量提升		10
+scalar replacement	标量替换		13
+scalar transformation	标量变换		1
+scanner	扫描器		1
+scanner generator	扫描器生成器		2
+schedule length	调度长度		12
+scheduling	调度		1
+scope	作用域		4
+scope of optimization	优化的范围		8
+search key	搜索键		6
+search path	搜索路径		5
+self loop	自环		9
+self-loop	自环		8
+self-recursive call	自递归调用		10
+semantic elaboration	语义展开		1
+semantic elaborator	语义展开器		1
+semilattice	半格		9
+semipruned ssa	半剪枝 SSA 形式		9
+semipruned ssa form	半剪枝 SSA 形式		9
+sentential form	句型	与 partB 一致；partC 用「句子形式」	3
+separate compilation	分离编译		1
+sequential ir	顺序 IR		1
+serialization edge	串行化边		12
+serialization latency	串行化延迟		12
+set partition	集合划分		2
+set-associative	组相联		14
+set-associative cache	组相联高速缓存		5
+setup loop	准备循环		8
+shadow index variable	影子索引变量		7
+sheaf of tables	表束	表链式查找环境	4
+shift action	移进动作		3
+shift item	移进项		3
+shift-reduce conflict	移进-归约冲突		3
+shift-reduce error	移进-归约错误		3
+shift-reduce parser	移进-归约语法分析器		3
+short-circuit evaluation	短路求值		7
+side effect	副作用		5
+side exit	侧出口		14
+simplifier	简化器		11
+simultaneous equations	联立方程		8
+single inheritance	单继承		5
+single-statement block	单语句块	4.3.2	4
+singleton rule	单结点规则		11
+skeleton parser	骨架语法分析器		3
+skeleton scanner	骨架扫描器		2
+slack time	空闲时间		12
+snapshot tool	快照工具		6
+software pipelining	软件流水线		8
+software-managed heap	软件管理的堆		14
+source code	源代码		1
+source name	源名		12
+source-to-source translator	源到源翻译器		1
+sparse conditional constant propagation	稀疏条件常量传播	SCCP	9
+sparse matrix	稀疏矩阵		3
+sparse set	稀疏集		9
+sparse simple constant propagation	稀疏简单常量传播	SSCP	9
+specialization	特化		10
+specification-driven	规范驱动		11
+spill	溢出		13
+spill code	溢出代码		12
+spill cost	溢出代价		13
+spill location	溢出位置		7
+spill metric	溢出度量		13
+spill-everywhere	处处溢出		13
+ssa graph	SSA 图		10
+ssa name	SSA 名		13
+stable pool	稳定池		6
+stack	栈		5
+stack allocation	栈分配		6
+stack model	栈模型	4.7.1	4
+stack-machine code	栈机代码		4
+standardized linkage	标准化链接		6
+start set	START 集合		3
+start state	起始状态		2
+start symbol	开始符号		3
+static allocation	静态分配		6
+static analysis	静态分析	4.2	1
+static binding	静态绑定		5
+static call	静态调用		8
+static coordinate	静态坐标		5
+static dispatch	静态分派		6
+static distance	静态距离		6
+static link	静态链接		6
+static single assignment	静态单赋值形式	SSA	9
+static variable	静态变量	4.7.3	4
+stop and copy collector	停止-复制收集器		6
+storage assignment	存储分配		5
+storage class	存储类别		5
+storage layout	存储布局		5
+storage map	存储映射	4.1	4
+strength reduction	强度削弱		10
+strict dominance	严格支配		9
+string concatenation	字符串连接		7
+string table	字符串表	4.2	4
+strongly connected component	强连通分量	SCC	10
+structural equivalence	结构等价		5
+structure array	结构数组	quadruple 的一种实现方式	4
+structure table	结构表		4
+structured data-flow analysis	结构数据流分析		9
+stub	桩		14
+subclass	子类		4
+subset construction	子集构造		2
+subtype polymorphism	子类型多态		5
+summary information	摘要信息		8
+summary tile	摘要图块		13
+superblock cloning	超级块克隆	第 10 章已用	10
+superclass	超类		4
+superlocal instruction scheduling	超局部指令调度		8
+superlocal scheduling	超局部调度		12
+superlocal value numbering	超局部值编号	SVN	8
+superscalar	超标量		12
+swap problem	交换问题		9
+symbol table	符号表		4
+symbolic execution	符号执行		9
+symbolic interpretation	符号解释		11
+symbolic simplifier	符号化简器		11
+synchronizing word	同步单词		3
+syntactic category	语法范畴		2
+syntactic variable	句法变量		1
+syntax	语法		1
+syntax tree	语法树		4
+syntax-directed editor	语法指导编辑器	4.3.1	4
+syntax-driven action	语法制导动作		5
+syntax-driven computation	语法制导计算		5
+syntax-driven translation	语法制导翻译		5
+table-driven ll(1) parser	表驱动的 LL(1) 语法分析器		3
+table-driven parser	表驱动的语法分析器		3
+table-driven scanner	表驱动扫描器		2
+table-filling algorithm	表填写算法		3
+tag	标记	运行时类型字段	5
+tail call	尾调用		7
+tail recursion	尾递归		7
+tail-call optimization	尾调用优化		10
+taken branch	跳转分支		4
+target machine	目标机器		1
+temporary value	临时值		5
+terminal	终结符		3
+test-and-branch sequence	测试并分支序列		8
+three-address code	三地址码		4
+throughput	吞吐量		12
+throw-away code generation	丢弃式代码生成		14
+thunk	thunk	保留原文	6
+tie-breaking	平局判定		12
+tile	铺砌块	tile	11
+tile tree	图块树		13
+tiling	铺砌	tiling	11
+timer interrupt	定时器中断		8
+token	单词		2
+top element	顶元素	⊤	9
+top-down parser	自顶向下的语法分析器		3
+top-down parsing	自顶向下语法分析		3
+top-of-stack pointer	栈顶指针	TOS	6
+trace	轨迹		12
+trace cache	轨迹缓存		14
+trace linking	轨迹链接		14
+trace optimizer	轨迹优化器		14
+trace scheduling	轨迹调度		12
+trace splitting	轨迹拆分		14
+trace-entry block	轨迹入口块		14
+trace-entry table	轨迹入口表		14
+trampoline function	跳板函数		5
+transition diagram	转移图		2
+transition function	转移函数		2
+transition table	转移表		2
+translation lookaside buffer	转换后备缓冲区		8
+tree-height balancing	树高平衡	4.3.1	4
+tree-matching automaton	树匹配自动机		11
+tree-pattern matching	树模式匹配		11
+treewalk	树遍历	4.3.1	4
+treewalk code generator	树遍历代码生成器		7
+trigger for compilation	编译触发条件		14
+trivially colored	容易着色	指度数小于 k 的节点	13
+two-address code	双地址码		4
+type cast	类型转换		3
+type checking	类型检查		1
+type equivalence	类型等价		5
+type inference	类型推断		5
+type signature	类型签名		5
+type speculation	类型推测		14
+type system	类型系统		5
+type-based code specialization	基于类型的代码特化		14
+unambiguous value	无二义性的值	4.7.1	4
+unification	合一		5
+uninitialized variable	未初始化变量		8
+union-find	并查集		13
+universal jump function	全能跳转函数		9
+unreachable code	不可达代码		10
+unroll factor	展开因子		8
+unroll-and-jam	展开并融合		8
+unsigned integer	无符号整数		2
+upward exposed	向上暴露		8
+upward exposed use	向上暴露使用		12
+upward-exposed	向上暴露		10
+upward-exposed expression	向上暴露表达式	UEEXPR	9
+upward-exposed variable	向上暴露变量	UEVAR	8
+useless code	无用代码		10
+useless production	无用产生式		3
+v-clear path	v-清晰路径		9
+valid configuration	合法配置		2
+value identity	值同一性		10
+value numbering	值编号		8
+value table	值表		8
+variable	变量		1
+variable latency operation	可变延迟运算		12
+variant record	变体记录		5
+vector of pointers	指针向量	quadruple 的一种实现方式	4
+virtual address space	虚拟地址空间		5
+virtual function	虚函数		5
+virtual machine	虚拟机		1
+virtual method	虚方法		6
+virtual name	虚拟名		4
+virtual register	虚拟寄存器		11
+visibility	可见性		5
+vliw processor	VLIW 处理器	超长指令字处理器	12
+well formed	良构		1
+whitespace	空白		2
+whole-program methods	全程序方法		8
+widening	加宽		7
+working set	工作集		8
+worklist	工作链表	WorkList	3
+zero-cost splitting	零代价分裂		13
+ε-transition	ε 转移	不推进输入的转移	2
