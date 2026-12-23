@@ -71,17 +71,19 @@ not_in_nav: |
 
 # NAV:START
 nav:
-  - 第1卷　正文:
+  - 第一卷　编译基础与前端:
       - 第 1 章　编译概述: chapters/ch01.md
       - 第 2 章　扫描器: chapters/ch02.md
       - 第 3 章　语法分析器: chapters/ch03.md
       - 第 4 章　中间表示: chapters/ch04.md
+  - 第二卷　中端与优化:
       - 第 5 章　语法制导翻译: chapters/ch05.md
       - 第 6 章　过程的实现: chapters/ch06.md
       - 第 7 章　代码形状: chapters/ch07.md
       - 第 8 章　优化导论: chapters/ch08.md
       - 第 9 章　数据流分析: chapters/ch09.md
       - 第 10 章　标量优化: chapters/ch10.md
+  - 第三卷　后端与运行时:
       - 第 11 章　指令选择: chapters/ch11.md
       - 第 12 章　指令调度: chapters/ch12.md
       - 第 13 章　寄存器分配: chapters/ch13.md
@@ -103,8 +105,12 @@ extra:
       link: contents/
     - text: 卷
       children:
-        - text: 第1卷　正文
+        - text: 第一卷　编译基础与前端
           link: chapters/ch01/
+        - text: 第二卷　中端与优化
+          link: chapters/ch05/
+        - text: 第三卷　后端与运行时
+          link: chapters/ch11/
     - text: 附录
       children:
         - text: 术语表

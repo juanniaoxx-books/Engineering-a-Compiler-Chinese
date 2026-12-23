@@ -16,7 +16,9 @@ hide:
 </div>
 <div class="vol-grid">
 <!-- VOLUMES:START -->
-<a class="vol-card" href="chapters/ch01/"><div class="vol-no">第1卷</div><div class="vol-title">正文</div><div class="vol-en">Main Text</div><div class="vol-chap">第 1 章　编译概述<br>第 2 章　扫描器<br>第 3 章　语法分析器<br>第 4 章　中间表示<br>第 5 章　语法制导翻译<br>第 6 章　过程的实现<br>第 7 章　代码形状<br>第 8 章　优化导论<br>第 9 章　数据流分析<br>第 10 章　标量优化<br>第 11 章　指令选择<br>第 12 章　指令调度<br>第 13 章　寄存器分配<br>第 14 章　运行时优化</div></a>
+<a class="vol-card" href="chapters/ch01/"><div class="vol-no">第一卷</div><div class="vol-title">编译基础与前端</div><div class="vol-en">Foundations and Front End</div><div class="vol-chap">第 1 章　编译概述<br>第 2 章　扫描器<br>第 3 章　语法分析器<br>第 4 章　中间表示</div></a>
+<a class="vol-card" href="chapters/ch05/"><div class="vol-no">第二卷</div><div class="vol-title">中端与优化</div><div class="vol-en">Middle End and Optimization</div><div class="vol-chap">第 5 章　语法制导翻译<br>第 6 章　过程的实现<br>第 7 章　代码形状<br>第 8 章　优化导论<br>第 9 章　数据流分析<br>第 10 章　标量优化</div></a>
+<a class="vol-card" href="chapters/ch11/"><div class="vol-no">第三卷</div><div class="vol-title">后端与运行时</div><div class="vol-en">Back End and Runtime</div><div class="vol-chap">第 11 章　指令选择<br>第 12 章　指令调度<br>第 13 章　寄存器分配<br>第 14 章　运行时优化</div></a>
 <!-- VOLUMES:END -->
 </div>
 <div class="cover-stats">
