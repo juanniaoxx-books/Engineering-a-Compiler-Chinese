@@ -32,6 +32,7 @@ theme:
         name: 切换到浅色模式
   features:
     - navigation.sections
+    - navigation.indexes
     - navigation.top
     - navigation.footer
     - navigation.tracking
@@ -73,21 +74,111 @@ not_in_nav: |
 nav:
   - 第一卷　编译基础与前端:
       - 第 1 章　编译概述: chapters/ch01.md
-      - 第 2 章　扫描器: chapters/ch02.md
-      - 第 3 章　语法分析器: chapters/ch03.md
-      - 第 4 章　中间表示: chapters/ch04.md
+      - 第 2 章　扫描器:
+          - "章首与导读": chapters/ch02/index.md
+          - "2.1 引言": chapters/ch02/21-引言.md
+          - "2.2 识别单词": chapters/ch02/22-识别单词.md
+          - "2.3 正则表达式": chapters/ch02/23-正则表达式.md
+          - "2.4 从正则表达式到扫描器": chapters/ch02/24-从正则表达式到扫描器.md
+          - "2.5 实现扫描器": chapters/ch02/25-实现扫描器.md
+          - "2.6 进阶话题": chapters/ch02/26-进阶话题.md
+          - "2.7 总结与展望": chapters/ch02/27-总结与展望.md
+      - 第 3 章　语法分析器:
+          - "章首与导读": chapters/ch03/index.md
+          - "3.1 引言": chapters/ch03/31-引言.md
+          - "3.2 表达语法": chapters/ch03/32-表达语法.md
+          - "3.3 自顶向下语法分析": chapters/ch03/33-自顶向下语法分析.md
+          - "3.4 自底向上语法分析": chapters/ch03/34-自底向上语法分析.md
+          - "3.5 实践问题": chapters/ch03/35-实践问题.md
+          - "3.6 高级主题": chapters/ch03/36-高级主题.md
+          - "3.7 小结与展望": chapters/ch03/37-小结与展望.md
+      - 第 4 章　中间表示:
+          - "章首与导读": chapters/ch04/index.md
+          - "4.1 引言": chapters/ch04/41-引言.md
+          - "4.2 中间表示的分类": chapters/ch04/42-中间表示的分类.md
+          - "4.3 图形 IR": chapters/ch04/43-图形-ir.md
+          - "4.4 线性 IR": chapters/ch04/44-线性-ir.md
+          - "4.5 符号表": chapters/ch04/45-符号表.md
+          - "4.6 名称空间": chapters/ch04/46-名称空间.md
+          - "4.7 值在内存中的放置": chapters/ch04/47-值在内存中的放置.md
+          - "4.8 总结与展望": chapters/ch04/48-总结与展望.md
   - 第二卷　中端与优化:
-      - 第 5 章　语法制导翻译: chapters/ch05.md
-      - 第 6 章　过程的实现: chapters/ch06.md
-      - 第 7 章　代码形状: chapters/ch07.md
-      - 第 8 章　优化导论: chapters/ch08.md
-      - 第 9 章　数据流分析: chapters/ch09.md
-      - 第 10 章　标量优化: chapters/ch10.md
+      - 第 5 章　语法制导翻译:
+          - "章首与导读": chapters/ch05/index.md
+          - "5.1 引言": chapters/ch05/51-引言.md
+          - "5.2 背景": chapters/ch05/52-背景.md
+          - "5.3 语法制导翻译": chapters/ch05/53-语法制导翻译.md
+          - "5.4 为命名环境建模": chapters/ch05/54-为命名环境建模.md
+          - "5.5 类型信息": chapters/ch05/55-类型信息.md
+          - "5.6 存储布局": chapters/ch05/56-存储布局.md
+          - "5.7 高级主题": chapters/ch05/57-高级主题.md
+          - "5.8 总结与展望": chapters/ch05/58-总结与展望.md
+      - 第 6 章　过程的实现:
+          - "章首与导读": chapters/ch06/index.md
+          - "6.1 引言": chapters/ch06/61-引言.md
+          - "6.2 背景": chapters/ch06/62-背景.md
+          - "6.3 命名的运行时支持": chapters/ch06/63-命名的运行时支持.md
+          - "6.4 过程间的传值": chapters/ch06/64-过程间的传值.md
+          - "6.5 标准化链接": chapters/ch06/65-标准化链接.md
+          - "6.6 高级主题": chapters/ch06/66-高级主题.md
+          - "6.7 总结与展望": chapters/ch06/67-总结与展望.md
+      - 第 7 章　代码形状:
+          - "章首与导读": chapters/ch07/index.md
+          - "7.1 引言": chapters/ch07/71-引言.md
+          - "7.2 算术运算符": chapters/ch07/72-算术运算符.md
+          - "7.3 取值的访问方法": chapters/ch07/73-取值的访问方法.md
+          - "7.4 布尔运算符与关系运算符": chapters/ch07/74-布尔运算符与关系运算符.md
+          - "7.5 控制流构造": chapters/ch07/75-控制流构造.md
+          - "7.6 字符串操作": chapters/ch07/76-字符串操作.md
+          - "7.7 过程调用": chapters/ch07/77-过程调用.md
+          - "7.8 总结与展望": chapters/ch07/78-总结与展望.md
+      - 第 8 章　优化导论:
+          - "章首与导读": chapters/ch08/index.md
+          - "8.1 引言": chapters/ch08/81-引言.md
+          - "8.2 背景": chapters/ch08/82-背景.md
+          - "8.3 优化的范围": chapters/ch08/83-优化的范围.md
+          - "8.4 局部优化": chapters/ch08/84-局部优化.md
+          - "8.5 区域优化": chapters/ch08/85-区域优化.md
+          - "8.6 全局优化": chapters/ch08/86-全局优化.md
+          - "8.7 过程间优化": chapters/ch08/87-过程间优化.md
+          - "8.8 总结与展望": chapters/ch08/88-总结与展望.md
+      - 第 9 章　数据流分析:
+          - "章首与导读": chapters/ch09/index.md
+          - "9.1 引言": chapters/ch09/91-引言.md
+          - "9.2 迭代数据流分析": chapters/ch09/92-迭代数据流分析.md
+          - "9.3 静态单赋值形式": chapters/ch09/93-静态单赋值形式.md
+          - "9.4 过程间分析": chapters/ch09/94-过程间分析.md
+          - "9.5 高级主题": chapters/ch09/95-高级主题.md
+          - "9.6 总结与展望": chapters/ch09/96-总结与展望.md
+      - 第 10 章　标量优化:
+          - "章首与导读": chapters/ch10/index.md
+          - "10.1 引言": chapters/ch10/101-引言.md
+          - "10.2 死代码消除": chapters/ch10/102-死代码消除.md
+          - "10.3 代码移动": chapters/ch10/103-代码移动.md
+          - "10.4 特化": chapters/ch10/104-特化.md
+          - "10.5 冗余消除": chapters/ch10/105-冗余消除.md
+          - "10.6 启用其他变换": chapters/ch10/106-启用其他变换.md
+          - "10.7 高级主题": chapters/ch10/107-高级主题.md
+          - "10.8 总结与展望": chapters/ch10/108-总结与展望.md
   - 第三卷　后端与运行时:
       - 第 11 章　指令选择: chapters/ch11.md
       - 第 12 章　指令调度: chapters/ch12.md
-      - 第 13 章　寄存器分配: chapters/ch13.md
-      - 第 14 章　运行时优化: chapters/ch14.md
+      - 第 13 章　寄存器分配:
+          - "章首与导读": chapters/ch13/index.md
+          - "13.1 引言": chapters/ch13/131-引言.md
+          - "13.2 背景": chapters/ch13/132-背景.md
+          - "13.3 局部寄存器分配": chapters/ch13/133-局部寄存器分配.md
+          - "13.4 通过图着色进行全局分配": chapters/ch13/134-通过图着色进行全局分配.md
+          - "13.5 高级话题": chapters/ch13/135-高级话题.md
+          - "13.6 总结与展望": chapters/ch13/136-总结与展望.md
+      - 第 14 章　运行时优化:
+          - "章首与导读": chapters/ch14/index.md
+          - "14.1 引言": chapters/ch14/141-引言.md
+          - "14.2 背景": chapters/ch14/142-背景.md
+          - "14.3 热点轨迹优化": chapters/ch14/143-热点轨迹优化.md
+          - "14.4 热方法优化": chapters/ch14/144-热方法优化.md
+          - "14.5 高级主题": chapters/ch14/145-高级主题.md
+          - "14.6 总结与展望": chapters/ch14/146-总结与展望.md
   - 附录:
       - 术语表: glossary.md
       - 关于本书: about.md
@@ -124,3 +215,4 @@ extra_css:
 
 extra_javascript:
   - assets/js/book.js
+  - assets/js/chapter-redirect.js
